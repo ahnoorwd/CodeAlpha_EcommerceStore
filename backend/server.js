@@ -1,8 +1,9 @@
-require('dotenv').config();
+require('dotenv').config();              // MUST be first
+require('./config/firebase');            // then Firebase
+
 const express = require('express');
 const cors = require('cors');
 const connectDB = require('./config/db');
-// require('./config/firebase');   // turn on in Phase 3
 
 connectDB();
 const app = express();
@@ -12,9 +13,9 @@ app.use(express.json());
 
 app.get('/', (req, res) => res.send('E-commerce API is running'));
 
-// app.use('/api/auth', require('./routes/authRoutes'));
-// app.use('/api/products', require('./routes/productRoutes'));
-// app.use('/api/orders', require('./routes/orderRoutes'));
+app.use('/api/auth', require('./routes/authRoutes'));
+// app.use('/api/products', require('./routes/productRoutes'));   // Phase 4
+// app.use('/api/orders', require('./routes/orderRoutes'));       // Phase 4
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
