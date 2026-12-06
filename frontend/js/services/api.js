@@ -1,4 +1,8 @@
-const API_URL = 'http://localhost:5000/api';
+const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+const API_URL = isLocal
+  ? 'http://localhost:5000/api'
+  : 'https://codealpha-ecommercestore-6llb.onrender.com/api';
 
 // Returns a fresh Firebase token if logged in, otherwise null
 async function getToken() {
