@@ -31,7 +31,8 @@ const removeFromCart = (id) => saveCart(getCart().filter(i => i.productId !== id
 const clearCart = () => saveCart([]);
 const cartTotal = () => getCart().reduce((sum, i) => sum + i.price * i.quantity, 0);
 
+
 function updateCartCount() {
-  const el = document.getElementById('cart-count');
-  if (el) el.textContent = getCart().reduce((n, i) => n + i.quantity, 0);
+  const count = getCart().reduce((n, i) => n + i.quantity, 0);
+  document.querySelectorAll('.cart-count').forEach(el => el.textContent = count);
 }

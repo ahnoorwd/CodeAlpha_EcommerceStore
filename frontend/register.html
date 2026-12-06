@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Register</title>
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-800">
+  <header id="navbar"></header>
+
+  <main class="px-4 py-10 md:py-16">
+    <div class="mx-auto w-full max-w-md rounded-xl bg-white p-6 shadow md:p-8">
+      <h1 class="mb-1 text-2xl font-bold">Create an account</h1>
+      <p class="mb-6 text-sm text-gray-500">Sign up to start shopping.</p>
+
+      <form id="auth-form" class="space-y-4">
+        <input name="displayName" type="text" placeholder="Full name" class="input" required>
+        <input name="email" type="email" placeholder="Email" class="input" required>
+        <input name="password" type="password" placeholder="Password (min 6 characters)" class="input" minlength="6" required>
+        <button type="submit" class="btn w-full">Register</button>
+      </form>
+
+      <div class="my-5 flex items-center gap-3 text-xs text-gray-400">
+        <span class="h-px flex-1 bg-gray-200"></span>OR<span class="h-px flex-1 bg-gray-200"></span>
+      </div>
+
+      <button id="google-btn" class="btn-outline w-full">Sign up with Google</button>
+
+      <p id="msg" class="mt-4 text-sm text-red-600"></p>
+      <p class="mt-4 text-center text-sm">
+        Already have an account? <a href="login.html" class="font-medium text-red-600 hover:underline">Login</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth-compat.js"></script>
+  <script src="js/services/firebase.js"></script>
+  <script src="js/services/api.js"></script>
+  <script src="js/utils/cart.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/pages/auth.js"></script>
+</body>
+</html>
