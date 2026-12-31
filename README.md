@@ -6,5 +6,11 @@ A simple full-stack e-commerce store built for the CodeAlpha Full Stack Developm
 - `frontend/` – HTML, Tailwind CSS, JavaScript
 - `backend/` – Node.js, Express.js, MongoDB, Firebase Admin
 
+## live link 
+https://codealpha-ecommerceproject.netlify.app/
+
+## Note 
+Please reload the server and wait a minute. 
+
 ## Status
-Work in progress
+done the work ... 
